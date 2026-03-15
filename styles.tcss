@@ -1,0 +1,22 @@
+Screen {
+    layout: vertical;
+}
+
+#chat {
+    height: 1fr;
+    border: round green;
+    padding: 1;
+}
+
+Input {
+    dock: bottom;
+    margin: 2;
+
+}
+
+Markdown {
+    margin: 1;
+    width: 100%;
+    text-wrap: wrap;
+    overflow-x: hidden;
+}
